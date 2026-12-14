@@ -1,0 +1,11 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+yt-dlp
+edge-tts>=6.1.12
+deep-translator>=1.11
+faster-whisper>=1.0.3
+demucs>=4.0.1
+pyannote.audio>=3.3
+librosa>=0.10
+numpy
+soundfile

@@ -1,0 +1,7 @@
+{
+  "appId": "com.voxa.studio",
+  "appName": "Voxa",
+  "webDir": "www",
+  "server": { "androidScheme": "https", "cleartext": true },
+  "android": { "allowMixedContent": true }
+}
